@@ -1,0 +1,33 @@
+name: Algo no funciona
+description: Cuéntanos qué pasó con la app de ReelithMotion.
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisarnos. No pegues aquí claves, contraseñas ni tu correo: este espacio es público.
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Qué hacías, qué esperabas y qué salió. Si puedes, agrega una captura.
+    validations:
+      required: true
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: Tu sistema
+      options:
+        - Mac con chip de Apple
+        - Windows 10
+        - Windows 11
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de ReelithMotion
+      description: Está en la app, en Ajustes › Acerca de.
+      placeholder: "0.3.0"
+    validations:
+      required: true
