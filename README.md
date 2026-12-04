@@ -19,10 +19,10 @@ Describe el video que quieres y el agente lo arma en tu línea de tiempo, listo 
 
 ## Descargar
 
-| Sistema | Archivo | Requisitos |
+| Sistema | Descarga | Requisitos |
 | --- | --- | --- |
-| **Mac** | [ReelithMotion-mac-apple-silicon.dmg](https://github.com/ReelithLabs/reelith-motion-releases/releases/latest/download/ReelithMotion-mac-apple-silicon.dmg) | Chip de Apple (M1 o más nuevo) y macOS 14 o más nuevo |
-| **Windows** | [ReelithMotion-windows-x64.exe](https://github.com/ReelithLabs/reelith-motion-releases/releases/latest/download/ReelithMotion-windows-x64.exe) | Windows 10 u 11 de 64 bits |
+| **Mac** | [Descargar (.dmg)](https://github.com/ReelithLabs/reelith-motion-releases/releases/latest/download/ReelithMotion-mac-apple-silicon.dmg) | Chip de Apple (M1 o más nuevo) y macOS 14 o más nuevo |
+| **Windows** | [Descargar (.exe)](https://github.com/ReelithLabs/reelith-motion-releases/releases/latest/download/ReelithMotion-windows-x64.exe) | Windows 10 u 11 de 64 bits |
 
 Todas las versiones, con lo nuevo de cada una, están en [Versiones](https://github.com/ReelithLabs/reelith-motion-releases/releases).
 Para comprobar lo que bajaste, cada versión trae `SHA256SUMS.txt`. Las Mac con procesador Intel todavía no tienen versión.
